@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="ARM64" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="ufo.vcxproj" Id="159259be-202b-436e-9f21-00eafb8092e9" />
+</Solution>
